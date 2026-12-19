@@ -1,0 +1,88 @@
+{
+  "nemotron": {
+    "runs": [
+      {
+        "checkpoints": [
+          1,
+          2
+        ],
+        "model": "nemotron",
+        "seed": 2026091801,
+        "status": "complete",
+        "steps": 188
+      },
+      {
+        "checkpoints": [
+          1,
+          2
+        ],
+        "model": "nemotron",
+        "seed": 2026091802,
+        "status": "complete",
+        "steps": 188
+      },
+      {
+        "checkpoints": [
+          1,
+          2
+        ],
+        "model": "nemotron",
+        "seed": 2026091803,
+        "status": "complete",
+        "steps": 188
+      }
+    ],
+    "selection": {
+      "epoch": 2,
+      "rule": "macro cell and seed accuracy; earliest tie",
+      "test_used_for_selection": false,
+      "validation_accuracy": {
+        "1": 0.5333333333333333,
+        "2": 0.5580645161290323
+      }
+    }
+  },
+  "qwen": {
+    "runs": [
+      {
+        "checkpoints": [
+          1,
+          2
+        ],
+        "model": "qwen",
+        "seed": 2026091801,
+        "status": "complete",
+        "steps": 188
+      },
+      {
+        "checkpoints": [
+          1,
+          2
+        ],
+        "model": "qwen",
+        "seed": 2026091802,
+        "status": "complete",
+        "steps": 188
+      },
+      {
+        "checkpoints": [
+          1,
+          2
+        ],
+        "model": "qwen",
+        "seed": 2026091803,
+        "status": "complete",
+        "steps": 188
+      }
+    ],
+    "selection": {
+      "epoch": 1,
+      "rule": "macro cell and seed accuracy; earliest tie",
+      "test_used_for_selection": false,
+      "validation_accuracy": {
+        "1": 0.6075268817204301,
+        "2": 0.5956989247311828
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+condition,none,one_or_two,all_three,none_pct,one_or_two_pct,all_three_pct
+nemotron_base,122,48,30,61.0,24.0,15.0
+nemotron_tuned,126,265,209,21.0,44.2,34.8
+qwen_base,124,40,36,62.0,20.0,18.0
+qwen_tuned,142,213,245,23.7,35.5,40.8

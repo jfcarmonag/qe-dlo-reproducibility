@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+type: software
+title: "Fine-Tuning Language Models for Quantifier Elimination: Accuracy and Instability — Data and analysis code"
+version: "1.0.0"
+repository-code: "https://github.com/jfcarmonag/qe-dlo-reproducibility"
+message: "Please cite this release when using the benchmarks, recorded responses or analysis code. Cite the accompanying paper when discussing its findings."
+authors:
+  - given-names: Juan Felipe
+    family-names: Carmona
+    affiliation: Tecnologico de Monterrey
+  - given-names: Jorge
+    family-names: Cely
+    affiliation: Laguna AI
+  - given-names: Yiby Karolina
+    family-names: Morales
+    affiliation: Tecnologico de Monterrey
+abstract: >-
+  This software reproduces the offline evaluation of Qwen and Nemotron on
+  quantifier elimination in dense linear orders without endpoints. It includes
+  the benchmark splits, construction records, 18,300 model responses, semantic
+  verifiers and paired analyses. The scripts reconstruct the twelve tables
+  and the data for Figure 1 from saved responses without model access.
+  The code is licensed under MIT. CC BY 4.0 applies to the dataset and
+  documentation to the extent described in LICENSE.md.
+keywords:
+  - quantifier elimination
+  - dense linear orders
+  - language models
+  - semantic equivalence
+  - paired evaluation
+  - reproducibility

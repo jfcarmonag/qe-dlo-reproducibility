@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Keep the reference CSV byte-identical to Python's csv.writer output.
+reference/figure.csv -text
+*.jsonl linguist-generated=true

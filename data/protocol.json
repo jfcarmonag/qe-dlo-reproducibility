@@ -1,0 +1,47 @@
+{
+  "batch_size": 20,
+  "causal_scope": "Associations with Q and A, not an isolated causal effect of alternation",
+  "confirmatory": {
+    "families": 200,
+    "fresh_before_model_outputs": true,
+    "per_cell": 20,
+    "sources": 200
+  },
+  "epochs": 2,
+  "learning_rate": "0.00005",
+  "lora_rank": 16,
+  "max_output_tokens": 256,
+  "models": {
+    "nemotron": {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
+    },
+    "qwen": {
+      "id": "Qwen/Qwen3.6-35B-A3B"
+    }
+  },
+  "nemotron_tokenizer_revision": "a9904d24bcc1d289a1950fa9d2b978c47cf903b9",
+  "primary_estimand": "SFT minus unadjusted macro-cell accuracy, averaged across all three seeds",
+  "runtime_versions": {
+    "tinker": "0.29.0",
+    "tokenizers": "0.23.2",
+    "transformers": "5.17.0",
+    "z3-solver": "4.16.0.0"
+  },
+  "seeds": [
+    2026091801,
+    2026091802,
+    2026091803
+  ],
+  "selection": "mean validation accuracy across equal-size cells and all seeds; earliest tied epoch",
+  "smoke_gate": "At least 8/10 valid output contracts before and after one small batch per model; no accuracy gate",
+  "temperature": 0,
+  "thinking": false,
+  "uncertainty": "Resample whole source families, pair base and tuned answers, show all seeds",
+  "unchanged_variants": "Report separately; exclude from changed-pair instability denominators",
+  "unresolved_output_verification": "Halt; no semantic error label; preserve raw output",
+  "variants": [
+    "capture-avoiding bound-variable renaming",
+    "commutative child reversal"
+  ],
+  "version": "diverse-qe-september-execution-v2"
+}

@@ -1,0 +1,22 @@
+{
+  "graph": {
+    "all_components": 1226,
+    "edge_counts": {
+      "exact_structure": 228,
+      "near_structure": 525
+    },
+    "feature_heights": [
+      1,
+      2,
+      3
+    ],
+    "feature_vocabulary": 36149,
+    "jaccard_threshold": "9/10",
+    "largest_selected_component": 81,
+    "registry_rows": 14469,
+    "root_count": 1536,
+    "selected_components": 450,
+    "size_eligible_cross_root_pairs": 14630085
+  },
+  "selection_seed": 2026091815
+}
